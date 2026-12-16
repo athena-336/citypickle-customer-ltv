@@ -1,0 +1,6 @@
+# Customer-level data is confidential (names, emails, phone numbers) and is not stored in this repo.
+# The walkthrough video is also excluded because it shows customer emails on screen.
+data/
+*.csv
+*.mp4
+!results/score_file_schema.csv
